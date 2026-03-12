@@ -1,0 +1,14 @@
+npcs:
+  '1':
+    name: Gaga
+    type: ARMOR_STAND
+    location:
+      ==: org.bukkit.Location
+      world: world
+      x: -4.016361909632462
+      y: 63.0
+      z: 9.538083988575215
+      pitch: 2.9815269
+      yaw: 72.275826
+    glowing: false
+    interactions: []

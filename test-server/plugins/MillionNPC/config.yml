@@ -1,0 +1,31 @@
+settings:
+  language: en_US
+  auto-save-interval: 5
+  max-npcs-per-player: 0
+  view-distance: 64
+  debug: false
+
+defaults:
+  entity-type: PLAYER
+  show-name: true
+  invulnerable: true
+  has-ai: false
+  has-gravity: true
+  cooldown: 0
+
+hologram:
+  enabled: true
+  height-offset: 2.3
+  line-spacing: 0.3
+  auto-colors: true
+  default-color: '§f'
+
+interactions:
+  click-cooldown: 500
+  max-distance: 5.0
+  cooldown-message: '§cPlease wait %time% seconds'
+
+performance:
+  use-packets: true
+  async-skin-loading: true
+  cache-skins: true

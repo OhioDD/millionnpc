@@ -1,0 +1,100 @@
+MillionNPC - Complete GUI System
+=================================
+
+SINGLE COMMAND: /npc
+Opens the complete NPC management GUI system!
+
+FEATURES:
+---------
+
+✓ GUI-Based Management - Everything done through menus
+✓ Chat Input System - Type values in chat when prompted
+✓ Steve Skin Default - NPCs look like default Minecraft character
+✓ Entity Customization - Choose zombie, skeleton, villager, piglin, etc
+✓ Robust Skin Fetching - Mojang API integration
+✓ Immortal Option - Make NPCs invulnerable
+✓ Equipment System - Full armor & item management
+✓ Command Actions - Console commands, sounds, messages
+✓ Hologram Support - Floating text above NPCs
+✓ Settings - Glow, name visibility, cooldown, gravity
+
+MENU STRUCTURE:
+---------------
+
+/npc → NPC List GUI
+  ├─ Create New NPC (chat input for name)
+  └─ Click NPC → Main Menu
+      ├─ Commands (manage click actions)
+      │   ├─ Add Console Command
+      │   ├─ Add Sound
+      │   ├─ Add Message
+      │   └─ Remove commands (right-click)
+      │
+      ├─ Customize (entity & appearance)
+      │   ├─ Change Skin (Mojang API)
+      │   ├─ Entity Type (armor stand/zombie/skeleton/villager/piglin)
+      │   └─ Equipment (armor & items)
+      │
+      ├─ Settings
+      │   ├─ Glowing Effect (toggle)
+      │   ├─ Show Name (toggle)
+      │   ├─ Immortal (toggle - invulnerable)
+      │   ├─ Click Cooldown (seconds)
+      │   └─ Gravity (toggle)
+      │
+      ├─ Hologram (floating text)
+      │   ├─ Add Line
+      │   ├─ Remove Line (right-click)
+      │   └─ Clear All
+      │
+      ├─ Teleport to NPC
+      ├─ Move NPC Here
+      ├─ Rename NPC
+      └─ Delete NPC
+
+CHAT INPUT SYSTEM:
+------------------
+When you click certain options, you'll be prompted to type in chat:
+- NPC names
+- Console commands (use %player% for player name)
+- Sound names (e.g., ENTITY_VILLAGER_YES)
+- Messages (use & for colors)
+- Minecraft usernames for skins
+- Cooldown seconds
+- Hologram lines
+
+Type 'cancel' at any time to abort input.
+
+ENTITY TYPES:
+-------------
+- Armor Stand (default - looks like Steve with equipment)
+- Zombie
+- Skeleton
+- Villager
+- Piglin
+
+COMMAND TYPES:
+--------------
+- Console: Runs command as console (use %player% placeholder)
+- Sound: Plays sound to player
+- Message: Sends chat message to player (use & for colors)
+
+SKIN SYSTEM:
+------------
+- Fetches skins from Mojang API by username
+- Default: Steve skin
+- Cached for performance
+- Works with armor stand NPCs
+
+HELP COMMAND:
+-------------
+/npc help - Shows help information
+
+NOTES:
+------
+- All management done through GUIs
+- No complex commands to remember
+- Professional nested menu system
+- Robust error handling
+- Async skin fetching
+- Full customization options
